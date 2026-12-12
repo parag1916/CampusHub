@@ -1,0 +1,20 @@
+# Local secrets
+backend/config.local.json
+backend/config/config.local.json
+backend/.env
+.env
+.env.*
+
+# Build files
+backend/build/
+build/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/

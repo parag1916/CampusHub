@@ -1,0 +1,59 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusHub Login</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body data-page="login">
+
+    <main class="login-page">
+        <section class="login-card">
+
+            <h1>CampusHub</h1>
+            <p>Sign in to your college portal.</p>
+
+            <form id="loginForm">
+
+                <label for="email">Email Address</label>
+                <input
+                    class="form-control"
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    autocomplete="username"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    class="form-control"
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <p id="loginMessage" role="alert"></p>
+
+                <button class="primary-btn" id="loginButton" type="submit">
+                    Sign In
+                </button>
+
+            </form>
+
+        </section>
+    </main>
+
+    <script src="../js/app.js"></script>
+
+</body>
+</html>
